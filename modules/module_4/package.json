@@ -1,0 +1,14 @@
+{
+  "name": "module_4",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Running dev in module 2'",
+    "build": "echo 'Building module 2'",
+    "test": "echo 'Testing module 2'"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

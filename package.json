@@ -1,0 +1,19 @@
+{
+  "name": "root",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "modules/*"
+  ],
+  "dependencies": {
+    "module_1": "*",
+    "module_2": "*",
+    "module_3": "*",
+    "module_4": "*"
+  },
+  "scripts": {
+    "dev": "node index.js",
+    "build": "yarn workspaces run build",
+    "test": "yarn workspaces run test"
+  }
+}

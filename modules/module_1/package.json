@@ -1,0 +1,10 @@
+{
+  "name": "module_1",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Running dev in module 1'",
+    "build": "echo 'Building module 1'",
+    "test": "echo 'Testing module 1'"
+  }
+}
